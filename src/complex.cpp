@@ -40,5 +40,6 @@ return sqrt(realNum*realNum + imagNum*imagNum);
 }
 
 string ComplexNumber::prettyprint() const {
+
     return to_string(realNum) + " + " + to_string(imagNum);
 }

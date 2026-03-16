@@ -2,6 +2,7 @@
 using namespace std;
 class ComplexNumber {
     private:
+
     float realNum;
     float imagNum;
 
